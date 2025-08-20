@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+</head>
+<body>
+<p></p>
+<div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>SALUDOS Y DESPEDIDAS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('greet_grupal')">Saludar</button>
+      <div class="btn-group">
+        <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Saludar por nombre
+          <span class="caret"></span></button>
+          <ul class="dropdown-menu">
+            <li><a style="font-size: large;" onclick="handleButtonClick('hi10')">Hola Bastián</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('hi11')">Hola Cristóbal</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('hi12')">Hola Oliver</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('hi13')">Hola Damarys</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('hi14')">Hola Giselle</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('hi15')">Hola Avril</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('hi16')">Hola Antonella</a></li>
+			      <li><a style="font-size: large;" onclick="handleButtonClick('hi17')">Hola Ainhoa</a></li>
+			      <li><a style="font-size: large;" onclick="handleButtonClick('hi18')">Hola Paula</a></li>
+			      <li><a style="font-size: large;" onclick="handleButtonClick('hi19')">Hola Patti</a></li>
+			      <li><a style="font-size: large;" onclick="handleButtonClick('hi20')">Hola Priscilla</a></li>
+          </ul>
+      </div>
+      <p></p>
+      <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('lets_go')">Vamos a jugar</button>
+      <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('bye_grupal')">Despedirse 🙋‍♂️</button>
+      <p></p>
+      <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('bye2_grupal')">Despedirse 🙋‍♀️</button>
+      <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('final')">Eso es todo por hoy</button>
+      <p></p>
+      <div class="btn-group">
+        <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Despedirse por nombre
+          <span class="caret"></span></button>
+          <ul class="dropdown-menu">
+            <li><a style="font-size: large;" onclick="handleButtonClick('chao10')">Chao Bastián</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('chao11')">Chao Cristóbal</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('chao12')">Chao Oliver</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('chao13')">Chao Damarys</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('chao14')">Chao Giselle</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('chao15')">Chao Avril</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('chao16')">Chao Antonella</a></li>
+			      <li><a style="font-size: large;" onclick="handleButtonClick('chao17')">Chao Ainhoa</a></li>
+			      <li><a style="font-size: large;" onclick="handleButtonClick('chao18')">Chao Paula</a></li>
+			      <li><a style="font-size: large;" onclick="handleButtonClick('chao19')">Chao Patti</a></li>
+			      <li><a style="font-size: large;" onclick="handleButtonClick('chao20')">Chao Priscilla</a></li>
+          </ul>
+      </div>
+      <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('byeNP')">Nos Vemos Pronto</button>
+      <p></p>
+      <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('happyday_grupal')">Tengan un lindo dia</button>  
+	    <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('hifiveinstruction')">Decir choca los 5</button>
+      <p></p>
+      <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('highfive')">Choca los 5</button>
+      <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('bajar_brazo')">Bajar brazo</button>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>INSTRUCCIONES</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/conversation_grupal">Conversacion</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/activities">Actividades</a>
+      	<p>
+	    <a style="width: 350px;" class="btn btn-default btn-lg" href="/sesion1">Granja</a>
+	    <a style="width: 350px;" class="btn btn-default btn-lg" href="/sesion2">Selva</a>
+	    <a style="width: 350px;" class="btn btn-default btn-lg" href="/sesion3">Transportes terrestres</a>
+	    <a style="width: 350px;" class="btn btn-default btn-lg" href="/sesion4">Transportes aéreos</a>
+	    <a style="width: 350px;" class="btn btn-default btn-lg" href="/sesion5">Objetos de la cocina</a>
+	    <a style="width: 350px;" class="btn btn-default btn-lg" href="/sesion6">Objetos del baño</a>
+	    <a style="width: 350px;" class="btn btn-default btn-lg" href="/sesion7">Partes del cuerpo</a>
+	    <a style="width: 350px;" class="btn btn-default btn-lg" href="/sesion8">Operaciones</a>
+	    <a style="width: 350px;" class="btn btn-default btn-lg" href="/sesion10">Palabras</a>
+    </p>
+    </div>
+  </div>
+  <a style="width: 175px;" class="btn btn-default btn-lg" href="/">Menú</a>
+  <script>
+      function handleButtonClick(action) {
+      const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+      fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+          .then(response => response.json())
+          .then(data => {
+              console.log("Acción realizada: ", data.action);
+          })
+          .catch(error => console.error('Error:', error));
+      }
+  </script>
+</body>
+</html>

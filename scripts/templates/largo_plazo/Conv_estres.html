@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+  </head>
+  <body>
+  <h1>Conversación:</h1>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>PREGUNTAS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/howRU">¿Cómo estás?</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/name1">¿Cúal es mi nombre?</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/color">¿Cúal es tu color favorito?</a>
+      <p></p>
+      <a style="width: 248px;" class="btn btn-default btn-lg" href="/Conv_stress/animalFav">¿Cúal es tu animal favorito?</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/liketoplay">¿Te gusta jugar?</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>RESPUESTAS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/name2">Mi nombre es CASTOR</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/age">Yo tengo 10 anios</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/imGood">Yo estoy muy bien</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/Metoo">Yo también</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/Likewise">El mío también</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/Likewise2">La mía también</a>
+      <p></p>
+      <a style="width: 228px;" class="btn btn-default btn-lg" href="/Conv_stress/lo_tendre_en_cuenta">Lo tendre en cuenta</a>
+      <a style="width: 228px;" class="btn btn-default btn-lg" href="/Conv_stress/Hearthat">Me alegra escuchar eso</a>
+      <a style="width: 240px;" class="btn btn-default btn-lg" href="/Conv_stress/ColorGreen">Mi color favorito es el verde</a>
+      <p></p>
+      <a style="width: 260px;" class="btn btn-default btn-lg" href="/Conv_stress/MianimalFav">Mi animal favorito es el perro</a>
+      <a style="width: 220px;" class="btn btn-default btn-lg" href="/Conv_stress/DogSound">El perro hace...</a>
+      <a style="width: 220px;" class="btn btn-default btn-lg" href="/Conv_stress/Favthings">Me gusta jugar contigo</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/si">Si</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/no">No</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/nose">No lo sé</a>
+      <p></p>
+		  <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/thanks">Gracias</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Conv_stress/yourwelcome">De nada</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES OBJETIVO CONSEGUIDO</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/gj1">¡Muy Bien!</a>   <!-- Good Job -->
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/gj2">¡Te Felicito!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/gj3">¡Que Bien!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/gj4">¡Lo Lograste!</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/gj5">¡Lo Hiciste Bien!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/gj6">¡Felicitaciones!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/gj7">¡Excelente!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/gj8">¡Sigamos jugando!</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES PARA INCENTIVAR</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/nt1">Intenta Otra Vez</a> <!-- Nice Try -->
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/nt2">Estuvo Cerca</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/nt3">Casi lo Logras</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/nt5">¡Asi es!</a>
+      <p></p>
+      <a style="width: 150px;" class="btn btn-default btn-lg" href="/Conv_stress/nt7">¡No te escucho!</a>
+      <a style="width: 250px;" class="btn btn-default btn-lg" href="/Conv_stress/nt8">¡Puedes hablar mas fuerte!</a>
+      <a style="width: 150px;" class="btn btn-default btn-lg" href="/Conv_stress/nt9">¡Con gusto!</a>
+      <a style="width: 150px;" class="btn btn-default btn-lg" href="/Conv_stress/nt10">¡Sientate!</a>
+      <p></p>
+      <a style="width: 160px;" class="btn btn-default btn-lg" href="/Conv_stress/nt11">¡Ven!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/nt12">¡Ponme atencion!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/me_duele">Me duele</a>
+      <a style="width: 190px;" class="btn btn-default btn-lg" href="/Conv_stress/no_pegar">No me pegues duele</a>
+      <p></p>
+      <a style="width: 190px;" class="btn btn-default btn-lg" href="/Conv_stress/lastimar">Me estas lastimando</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/t1">Todo esta bien</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/t2">No pasa nada</a>
+      <a style="width: 160px;" class="btn btn-default btn-lg" href="/Conv_stress/t3">No</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/t4">Mirame</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/t5">No grites</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/t6">No llores</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/t7">Si</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/t8">Gracias</a>
+      <a style="width: 220px;" class="btn btn-default btn-lg" href="/Conv_stress/t9">Me alegra escuchar eso</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/Conv_stress/t10">Se dice por favor</a>
+    </div>
+  </div>
+  <p>
+    <a style="width: 200px;" class="btn btn-default btn-lg" href="/">Atrás</a>
+    <a style="width: 200px;" class="btn btn-default btn-lg" href="/">Menú</a>
+  </p>
+  </body>
+</html>

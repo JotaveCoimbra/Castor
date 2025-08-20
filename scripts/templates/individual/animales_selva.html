@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+</head>
+<body>
+  <h1>Animales de la selva</h1>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>NOMBRES</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Cedrick')">Cedrick</a>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Santy')">Santy  </a>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Emily')">Emily  </a>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Leon_n')">León   </a>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Matheo')">Matheo </a>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Dylan')">Dylan  </a>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>ANIMALES</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('leopardo')">Leopardo</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('canguro')">Canguro</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('elefante')">Elefante</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jirafa')">Jirafa</a></li>
+          <p></p>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('oso_polar')">Oso Polar</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('tigre')">Tigre</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('leon')">Leon</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('rinoceronte')">Rinoceronte</a></li>
+          <p></p>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('camello')">Camello</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('alce')">Alce</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('ciervo')">Ciervo</a></li>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>VAMOS A JUGAR CON...</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conleopardo')">Leopardo</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_concanguro')">Canguro</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conelefante')">Elefante</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conjirafa')">Jirafa</a></li>
+          <p></p>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conoso_polar')">Oso Polar</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_contigre')">Tigre</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conleon')">Leon</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conrinoceronte')">Rinoceronte</a></li>
+          <p></p>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_concamello')">Camello</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conalce')">Alce</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conciervo')">Ciervo</a></li>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>BUSCA</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_leopardo')">Leopardo</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_canguro')">Canguro</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_elefante')">Elefante</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_jirafa')">Jirafa</a></li>
+          <p></p>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_oso_polar')">Oso Polar</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_tigre')">Tigre</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_leon')">Leon</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_rinoceronte')">Rinoceronte</a></li>
+          <p></p>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_camello')">Camello</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_alce')">Alce</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_ciervo')">Ciervo</a></li>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>ENCUENTRA</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_leopardo')">Leopardo</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_canguro')">Canguro</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_elefante')">Elefante</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_jirafa')">Jirafa</a></li>
+          <p></p>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_oso_polar')">Oso Polar</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_tigre')">Tigre</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_leon')">Leon</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_rinoceronte')">Rinoceronte</a></li>
+          <p></p>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_camello')">Camello</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_alce')">Alce</a></li>
+          <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_ciervo')">Ciervo</a></li>
+        </div>
+    </div>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/individual">Menú</a>
+</body>
+<script>
+  function handleButtonClick(action) {
+  const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+  fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+      .then(response => response.json())
+      .then(data => {
+          console.log("Acción realizada: ", data.action);
+      })
+      .catch(error => console.error('Error:', error));
+  }
+</script>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+  </head>
+  <body>
+  <h1>Sesiones</h1>
+    <div style="text-align: center;">
+    <div class="panel panel-primary">
+  <div class="panel-heading"><h3 style="text-align: center;"><strong>CANCIONES NIVEL 2</strong></h3></div>
+  <div class="panel-body" style="text-align: center;">
+    <a style="width: 310px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round1')">Cabeza, Hombros, Rodillas y Pies</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round2')">Partes del Cuerpo</a>
+    <a style="width: 225px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round3')">Si Estas Feliz Y Lo Sabes</a>
+    <a style="width: 225px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('happy_birthday_song')">Cumpleanos feliz</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round4')">Chuchuwa</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round5')">Brinca y para</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round6')">Baile Animales</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round7')">Mueve el Cuerpo</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round8')">Baile del Gorila</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round9')">Soy una Taza</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round10')">Josefina la Gallina</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round11')">Saco la Manita</a>
+    <p></p>
+    <a style="width: 220px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round12')">El Osito esta Enojado</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round13')">El Baile del Sapito</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round14')">Congelados</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('vocales')">Ronda de las Vocales</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('los_colores')">Los Colores Voy a Decir</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('medios_transporte')">Los Medios de Transporte</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('un_elefante')">Un Elefante</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('a_mi_burro')" >Mi Burro</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('la_vaca_lola')" >La Vaca Lola</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('dias_semana')" >Dias de la Semana</a>
+    <p></p>
+    <a style="width: 160px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('colores_2')">Colores</a>
+    <a style="width: 170px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('numeros')">Numeros</a>
+    <a style="width: 178px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('sammy_hel')">Sammy el Heladero</a>
+    <a style="width: 190px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('figuras_geo')">Figuras Geometricas</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('hipopotamo')">Mi Hipopotamo</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('pin_pon')" >Pin Pon</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('el_auto_papa')" >El Auto de Papa</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('colores')" >Colores</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('sentimientos')">Sentimientos</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song1')">Pista Pop 🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song2')">Pista Electrónica 🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song3')">Pista Mapalé 🎵</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song4')">Pista Salsa ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song5')">Pista Merengue 🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song6')">Pista Reggaeton ‍🎵</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song7')">Pista llanera ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song8')">Pista aerobicos ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song9')">Pista Paw patrol ‍🎵</a>
+    <p></p>
+    <a style="width: 200px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song10')">Pista Sonic ‍🎵</a>
+    <a style="width: 234px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song11')">Pista Cumbia Monstruo ‍🎵</a>
+    <a style="width: 265px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song12')">Pista Bate con la Cucharita ‍🎵</a>
+    <p></p>
+    <a style="width: 200px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song13')">Pista Cumbia ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song14')">Pista Baile Chocolo ‍🎵</a>
+    <a style="width: 260px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song15')">Los Medios de Transporte ‍🎵</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song16')">Pista Reggaeton 2 ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song17')">Soy una Taza ‍🎵</a>     
+    <p></p>
+    <a style="width: 280px;" class="btn btn-default btn-lg" onclick="handleButtonClick('marcha_clementina')">La Marcha de mi Tía Clementina</a>
+    <a style="width: 230px;" class="btn btn-default btn-lg" onclick="handleButtonClick('el_sonido_de_los_animales')">El Sonido de los Animales</a>
+    <a style="width: 200px;" class="btn btn-default btn-lg" onclick="handleButtonClick('los_pollitos')">Los Pollitos Dicen</a>
+    <p></p>  
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Pollito_pio')">Pollito pio</a>  
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Las_ruedas_del_autobus')">Las Ruedas del Autobus</a>
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('La_risa_de_las_vocales')">La Risa de las Vocales</a>
+    <p></p>
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Mi_cuerpo_hace_musica')">Mi cuerpo hace musica</a>
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Viaja_por_el_mundo')">Viaja por el Mundo</a>
+  </div>
+</div>
+
+    <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>ACCIONES</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('stop')">Parar ⏹️</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('pause')">Pausar ⏸️</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('play')">Seguir ▶️</a>
+    </div>
+    </div>
+
+  <p>
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/grupos_main">Atrás</a>
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/">Menú</a>
+  </p>
+  <script>
+    function handleButtonClick(action) {
+    const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+    fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+        .then(response => response.json())
+        .then(data => {
+            console.log("Acción realizada: ", data.action);
+        })
+        .catch(error => console.error('Error:', error));
+    }
+  </script>
+  </body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery-3.5.1.min.js"></script>
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+</head>
+<body>
+<h1>CASTOR Robot 🤖</h1>
+<div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>SALUDOS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('hola_c')">Hola Cataleya</button>
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('chao_c')">Chao Cataleya</button>
+    </div>
+</div>
+<div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>CONVERSACIÓN</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('cansada')">Estás muy cansada?</button>
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('facil')">Cuál fue más fácil?</button>
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('dificil')">Cuál fue más díficil?</button>
+        <p></p>
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('ejercicio_c')">Qué ejercicio te gusto más?</button>   
+    </div>
+</div>
+<div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>REFUERZOS POSITIVOS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('vamos')">Vamos, tú puedes</button>
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('intenta')">Intentemoslo‍ otra vez</button>
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('gj5')">Lo hiciste muy bien</button>
+        <button class="btn btn-default btn-lg" onclick="handleButtonClick('excelente')">Excelente</button>
+    </div>
+</div>
+
+<p><h1 style="text-align: center;">Seguimiento de instrucciones</h1>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>EJERCICIOS</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+            <div class="btn-group">
+                <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Vamos a hacer ejercicios
+                  <span class="caret"></span></button>
+                  <ul class="dropdown-menu">
+                    <li><a style="font-size: large;" onclick="handleButtonClick('colchoneta')">En la colchoneta</a></li>
+                    <li><a style="font-size: large;" onclick="handleButtonClick('rollo')">En el rollo</a></li>
+                    <li><a style="font-size: large;" onclick="handleButtonClick('pelota')">Con la pelota</a></li>
+                  </ul>
+            </div>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('torre_cubos')">Vamos a hacer una torre de cubos</button>
+            <p></p>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('b_amarillo')">Busca el cubo amarillo 🟨</button>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('b_rojo')">Busca el cubo Rojo 🟥</button>
+            <p></p>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('b_verde')">Busca el cubo Verde 🟩</button>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('b_azul')">Busca el cubo Azul 🟦</button>
+            <p></p>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t_amarillo')">Toma el cubo amarillo 🟨</button>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t_rojo')">Toma el cubo Rojo 🟥</button>
+            <p></p>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t_verde')">Toma el cubo Verde 🟩</button>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t_azul')">Toma el cubo Azul 🟦</button>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>INDICACIONES</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+            <p>
+            <button style="width: 425px;" class="btn btn-default btn-lg" onclick="handleButtonClick('circuito_motor')">Hoy vamos a hacer un circuito motor</button>
+            </p>
+            <p>
+            <button style="width: 425px;" class="btn btn-default btn-lg" onclick="handleButtonClick('presta_atencion')">Presta atención a las indicaciones de los ejercicios</button>
+            </p>
+            <p>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cangrejo_2')">Vamos a hacer la pose del cangrejo</button>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('puente')">Vamos a hacer un puente</button>
+            </p>
+            <p>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cajon')">Vamos a subir el cajón</button>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('abdominales')">Vamos a hacer abdominales</button>
+            </p>
+            <p>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('bicicleta')">Vamos a hacer bicicleta</button>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('pies')">Te tocas los pies</button>
+            </p>
+            <p>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('parar')">Te vas a parar</button>
+            <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('caminar')">Y ahora vas a caminar</button>
+            </p>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>VIDEOS</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+        <button style="width: 350px;" class="btn btn-default btn-lg" onclick="abdominales()">Abdominales</button>
+        <button style="width: 350px;" class="btn btn-default btn-lg" onclick="bicicleta()">Bicicleta</button>
+        <p></p>
+        <button style="width: 350px;" class="btn btn-default btn-lg" onclick="cangrejo()">Cangrejo</button>
+        <button style="width: 350px;" class="btn btn-default btn-lg" onclick="pararse()">Pararse</button>
+        <p></p>
+        <button style="width: 350px;" class="btn btn-default btn-lg" onclick="puente()">Puente</button>
+        <button style="width: 350px;" class="btn btn-default btn-lg" onclick="tocar_pies()">Tocar los pies</button>
+        <p></p>
+        <button style="width: 350px;" class="btn btn-default btn-lg" onclick="cajon()">Subir y bajar cajón</button>
+        </div>
+    </div>
+    <!-- Modal -->
+      <div class="modal fade" id="abdominalModal" tabindex="-1" role="dialog" aria-labelledby="activityModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activityModalLabel">Abdominales</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" id="modal-body">
+                    <!-- Aquí se mostrará la actividad -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+      </div>
+    <!-- Modal -->
+      <div class="modal fade" id="bicicletaModal" tabindex="-1" role="dialog" aria-labelledby="activityModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activityModalLabel">Bicicleta</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" id="bicicleta-body">
+                    <!-- Aquí se mostrará la actividad -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+      </div>
+
+    <!-- Modal -->
+      <div class="modal fade" id="cangrejoModal" tabindex="-1" role="dialog" aria-labelledby="activityModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activityModalLabel">Cangrejo</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" id="cangrejo-body">
+                    <!-- Aquí se mostrará la actividad -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+      </div>
+    <!-- Modal -->
+      <div class="modal fade" id="pararseModal" tabindex="-1" role="dialog" aria-labelledby="activityModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activityModalLabel">Pararse</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" id="pararse-body">
+                    <!-- Aquí se mostrará la actividad -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+      </div>
+      </div>
+    <!-- Modal -->
+      <div class="modal fade" id="puenteModal" tabindex="-1" role="dialog" aria-labelledby="activityModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activityModalLabel">Puente</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" id="puente-body">
+                    <!-- Aquí se mostrará la actividad -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+      </div>
+      </div>
+    <!-- Modal -->
+      <div class="modal fade" id="tocarpiesModal" tabindex="-1" role="dialog" aria-labelledby="activityModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activityModalLabel">Tocar los pies</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" id="tocarpies-body">
+                    <!-- Aquí se mostrará la actividad -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+      </div>
+      </div>
+    <!-- Modal -->
+      <div class="modal fade" id="cajonModal" tabindex="-1" role="dialog" aria-labelledby="activityModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activityModalLabel">Subir y bajar Cajon</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" id="cajon-body">
+                    <!-- Aquí se mostrará la actividad -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+      </div>
+
+
+
+
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/">Menú</a>
+  <script>
+      function handleButtonClick(action) {
+      const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+      fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+          .then(response => response.json())
+          .then(data => {
+              console.log("Acción realizada: ", data.action);
+          })
+          .catch(error => console.error('Error:', error));
+      }
+  </script>
+  <script src="..\..\static\actividades.js"></script>
+</body>
+</html>

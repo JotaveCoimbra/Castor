@@ -1,0 +1,110 @@
+	<!DOCTYPE html>
+  <head>
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="..\static\bootstrap.min.css">
+    <script src="..\static\jquery.min.js"></script>
+    <script src="..\static\bootstrap.min.js"></script>
+    <style>
+      body
+      {
+        width: 800px;
+        margin: 0 auto;
+        background-color: white;
+        padding: 0 20px 20px 20px;
+        border: 3px solid black;
+        font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+      }
+  
+      h1
+      {
+        font-size: 50px;
+        text-align: center;
+      }
+  
+      p
+      {
+        text-align: center;
+      }
+  
+  
+      .button
+      {
+        background:transparent;
+        border: 1px solid transparent;
+        box-sizing: border-box;
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 1;
+        margin: 10px;
+        padding: 5px 15px;
+        text-align: center;
+        text-decoration: none;
+        display:inline-block;
+        outline:none;
+        position:relative;
+        top:0;
+        text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+        -webkit-transition: all 0.2s ease-in-out 0s;
+        -moz-transition: all 0.2s ease-in-out 0s;
+        -ms-transition: all 0.2s ease-in-out 0s;
+        transition: all 0.2s ease-in-out 0s;
+      }
+  
+      .grey
+      {
+        background:#4c4c4c;
+        color:#fff;
+        box-shadow: 0 2px 0 #333333;
+      }
+  
+      .grey:hover
+      {
+        background:#747373;
+      }
+  
+      .grey:active, .grey:focus
+      {
+        background:#444444;
+      }
+    </style>
+  </head>
+  <body>
+  <h1>CASTOR Robot 🤖</h1>
+  <p><b>Hola! Soy el Robot CASTOR 🤖</b></p>
+  <p><b>Bienvenido al Menú de Operación</b></p>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>TERAPIAS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/individual">Individual</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/kinesiologia">Kinesiologia</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/grupal">Grupal</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/largo_plazo">Largo Plazo</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/TO1">TO 1 - Luis</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/TO2">TO 2 - Selena</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/fonoaudiologia">Fono 1 - Camila</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/Fono2">Fono 2 - Jose</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>SISTEMA</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 350px;" class="btn btn-default btn-lg" href="/shutdown">Apagar 📴</a>
+      <a style="width: 350px;" class="btn btn-default btn-lg" href="/reboot">Reiniciar 🔄</a>
+    </div>
+  </div>
+  <script>
+    function handleButtonClick(action) {
+    const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+    fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+        .then(response => response.json())
+        .then(data => {
+            console.log("Acción realizada: ", data.action);
+        })
+        .catch(error => console.error('Error:', error));
+    }
+  </script>
+  </body>
+</html>

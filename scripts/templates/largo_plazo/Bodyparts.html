@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+  <head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+  </head>
+  <body>
+    <h1>Partes del cuerpo:</h1>
+    <div style="text-align: center;">
+        <a style="width: 350px;" class="btn btn-default btn-lg" href="/AC/BodyParts/sayBody">Explicar Actividad</a>
+        <div class="btn-group">
+          <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Nombre
+            <span class="caret"></span></button>
+            <ul class="dropdown-menu">
+              <li><a style="font-size: large;" href="/AC/BodyParts/name1">Daniel</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name2">Dayana</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name3">Jose</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name4">Julian Camilo</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name5">Juan Esteban</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name6">Martin</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name7">Felipe</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name8">Santiago</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name9">Valery</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name10">Yovan</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name11">Nicolas</a></li>
+              <li><a style="font-size: large;" href="/AC/BodyParts/name12">Juliana</a></li>
+            </ul>
+        </div>
+    </div>
+    <p></p>
+    <div class="panel panel-primary">
+      <div class="panel-heading"><h3 style="text-align: center;"><strong>IDENTIFICAR</strong></h3></div>
+      <div class="panel-body" style="text-align: center;">
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/pointHead">Cabeza</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/pointEyes">Ojos</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/pointNose">Nariz</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/pointMouth">Boca</a>
+      </div>
+    </div>
+    <div class="panel panel-primary">
+      <div class="panel-heading"><h3 style="text-align: center;"><strong>PREGUNTAR PARTES CASTOR</strong></h3></div>
+      <div class="panel-body" style="text-align: center;">
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/askHead">Cabeza</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/askEyes">Ojos</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/askNose">Nariz</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/askMouth">Boca</a>
+        <p></p>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/askFeet">Pies</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/askArms">Brazos</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/askStomatch">Barriga</a>
+      </div>
+    </div>
+    <div class="panel panel-primary">
+      <div class="panel-heading"><h3 style="text-align: center;"><strong>PREGUNTAR PARTES PACIENTE</strong></h3></div>
+      <div class="panel-body" style="text-align: center;">
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirHead">Cabeza</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirEyes">Ojos</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirNose">Nariz</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirMouth">Boca</a>
+        <p></p>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirFeet">Pies</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirArms">Brazos</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirStomatch">Barriga</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirKnees">Rodilla</a>
+        <p></p>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirShoulders">Hombros</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirhair">Cabello</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheireyebrows">Cejas</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirfingers">Dedos</a>
+        <p></p>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirback">Espalda</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirneck">Cuello</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/asktheirears">Orejas</a>
+      </div>
+    </div>
+    <div class="panel panel-primary">
+      <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES OBJETIVO CONSEGUIDO</strong></h3></div>
+      <div class="panel-body" style="text-align: center;">
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/gj1">¡Muy Bien!</a>   <!-- Good Job -->
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/gj2">¡Te Felicito!</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/gj3">¡Que Bien!</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/gj4">¡Lo Lograste!</a>
+        <p></p>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/gj5">¡Lo Hiciste Bien!</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/gj6">¡Felicitaciones!</a>
+        <a style="width: 175px;" class="btn btn-default btn-lg" href="/AC/BodyParts/gj7">¡Excelente!</a>
+      </div>
+    </div>
+    <div class="panel panel-primary">
+      <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES PARA INCENTIVAR</strong></h3></div>
+      <div class="panel-body" style="text-align: center;">
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt1">Intenta Otra Vez</a> <!-- Nice Try -->
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt2">Estuvo Cerca</a>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt3">Casi lo Logras</a>
+        <p></p>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt4">Sigue Así</a>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt5">¡Asi es!</a>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt6">¡Sigue Bailando!</a>
+        <p></p>
+        <a style="width: 228px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt7">¡No te escucho!</a>
+        <a style="width: 240px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt8">¡Puedes hablar mas fuerte!</a>
+        <a style="width: 228px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt9">¡Con gusto!</a>
+        <p></p>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt10">¡Sientate!</a>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt11">¡Ven!</a>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/nt12">¡Ponme atencion!</a>
+        <p></p>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/me_duele">Me duele</a>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/no_pegar">No me pegues duele</a>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/lastimar">Me estas lastimando</a>
+        <p></p>
+	      <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t1">Todo esta bien</a>
+  	    <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t2">No pasa nada</a>
+   	    <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t3">No</a>
+         <p></p>
+  	    <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t4">Mirame</a>
+    	  <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t5">No grites</a>
+    	  <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t6">No llores</a>
+        <p></p>
+    	  <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t7">Si</a>
+    	  <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t8">Gracias</a>
+    	  <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t9">Me alegra escuchar eso</a>
+        <p></p>
+        <a style="width: 233px;" class="btn btn-default btn-lg" href="/AC/BodyParts/t10">Se dice por favor</a>
+      </div>
+    </div>
+    <div class="panel panel-primary">
+      <div class="panel-heading"><h3 style="text-align: center;"><strong>EMOCIONES</strong></h3></div>
+      <div class="panel-body" style="text-align: center;">
+        <a style="width: 70px;" class="btn btn-default btn-lg" href="/AC/BodyParts/happy">🙂</a>
+        <a style="width: 70px;" class="btn btn-default btn-lg" href="/AC/BodyParts/sad">🙁</a>
+        <a style="width: 70px;" class="btn btn-default btn-lg" href="/AC/BodyParts/angry">😠</a>
+        <a style="width: 70px;" class="btn btn-default btn-lg" href="/AC/BodyParts/surprise">😮</a>
+        <a style="width: 70px;" class="btn btn-default btn-lg" href="/AC/BodyParts/neutral">😐</a>
+      </div>
+    </div>
+    <p>
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/AC">Atrás</a>
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/">Menú</a>
+    </p>
+  </body>
+</html>

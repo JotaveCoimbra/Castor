@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+  </head>
+  <body>
+  <h1>Sesion Imitacion verbal</h1>
+    <div style="text-align: center;">
+	<p>
+    <button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('explain_grupal2')">Explicacion 1: Repite después de mí</button>
+	<button style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('songBattle_grupal')">En la batalla ... 🎵</button>
+    </p>
+        <h2>Nombres: </h2>
+		<p>
+            <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name10')">Bastián</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name11')">Cristóbal</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name12')">Oliver</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name13')">Damarys</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name14')">Giselle</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name15')">Avril</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name16')">Antonella</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name17')">Ainhoa</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name18')">Paula</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name19')">Patti</button>
+			<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name20')">Priscilla</button>
+         </p>
+    </div>
+  <p></p>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>REPETIR PALABRAS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <p></p>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase8')">Mamá 👩</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase9')">Papá 👨</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase10')">Casa 🏠</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase11')">Libro 📖</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase12')">Lápiz ✏️</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase13')">Plato 🍽</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase14')">Avión ✈️</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase15')">Tren 🚂</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase16')">Auto 🚗</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase17')">Agua</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase18')">Camisa</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase19')">Cepillo</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase20')">Chaqueta</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase21')">Elefante</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase22')">Galleta</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase23')">Jabon</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase24')">Limon</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase25')">Mango</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase26')">Pantalon</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase27')">Pescado</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase28')">Shampoo</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('phrase29')">Sopa</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('vaca_l1v')">Vaca</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('caballo_l1v')">Caballo</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('chancho_l1v')">Chancho️</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('oveja_l1v')">Oveja</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('pollito_l1v')">Pollito</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('el_leon_vi')">Leon</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('el_mono_vi')">Mono️</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('el_elefante_vi')">Elefante</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('la_serpiente_vi')">Serpiente</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('el_sapo_vi')">Sapo</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cabeza_l1v')">Cabeza</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('brazos_l1v')">Brazos</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('piernas_l1v')">Piernas</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('manos_l1v')">Manos</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('pies_l1v')">Pies</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('ojos_l1v')">Ojos</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('boca_l1v')">Boca</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nariz_l1v')">Nariz</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('orejas_l1v')">Orejas️</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cejas_l1v')">Cejas</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cepillo_dientes_l1v')">Cepillo de Dientes</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('ducha_l1v')">Ducha</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('secador_pelo_l1v')">Secador de Pelo️</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jabon_l1v')">Jabon</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('lavamanos_l1v')">Lavamanos</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('toalla_l1v')">Toalla</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('taza_bano_l1v')">Taza de Baño️</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('refrigerador_l1v')">Refrigerador</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('olla_l1v')">Olla</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cuchara_l1v')">Cuchara</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('vaso_l1v')">Vaso</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cuchillo_l1v')">Cuchillo</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('amarillo_l1v')">Amarillo</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('azul_l1v')">Azul</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('rojo_l1v')">Rojo</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('negro_l1v')">Negro</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('blanco_l1v')">Blanco</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('verde_l1v')">Verde</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('morado_l1v')">Morado️</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('naranja_l1v')">Naranjo</button>
+	  
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cafe_l1v')">Cafe</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('rosado_l1v')">Rosado</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('auto_l1v')">Auto</button>
+	  <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('moto_l1v')">Moto</button>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES OBJETIVO CONSEGUIDO</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+	<button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name11')">Priscilla</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj1')">¡Muy Bien!</button>   <!-- Good Job -->
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj2')">¡Te Felicito!</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj3')">¡Que Bien!</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj4')">¡Lo Lograste!</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj5')">¡Lo Hiciste Bien!</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj6')">¡Felicitaciones!</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj7')">¡Excelente!</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj8')">¡Sigamos jugando!</button>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES PARA INCENTIVAR</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt1')">Intenta Otra Vez</button> 
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt2')">Estuvo Cerca</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt3')">Casi lo Logras</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt5')">¡Asi es!</button>
+      <p></p>
+      <button style="width: 150px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt7')">¡No te escucho!</button>
+      <button style="width: 250px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt8')">¡Puedes hablar mas fuerte!</button>
+      <button style="width: 150px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt9')">¡Con gusto!</button>
+      <button style="width: 150px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt10')">¡Sientate!</button>
+      <p></p>
+      <button style="width: 160px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt11')">¡Ven!</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nt12')">¡Ponme atencion!</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('me_duele')">Me duele</button>
+      <button style="width: 190px;" class="btn btn-default btn-lg" onclick="handleButtonClick('no_pegar')">No me pegues duele</button>
+      <p></p>
+      <button style="width: 190px;" class="btn btn-default btn-lg" onclick="handleButtonClick('lastimar')">Me estas lastimando</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t1')">Todo esta bien</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t2')">No pasa nada</button>
+      <button style="width: 160px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t3')">No</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t4')">Mirame</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t5')">No grites</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t6')">No llores</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t7')">Si</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t8')">Gracias</button>
+      <button style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t9')">Me alegra escuchar eso</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('t10')">Se dice por favor</button>
+	  <button style="width: 200px;" class="btn btn-default btn-lg" onclick="handleButtonClick('lookAtMe')">Mírame 👀</button>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>EMOCIONES</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <button style="width: 70px;" class="btn btn-default btn-lg" onclick="handleButtonClick('happy')">🙂</button>
+      <button style="width: 70px;" class="btn btn-default btn-lg" onclick="handleButtonClick('sad')">🙁</button>
+      <button style="width: 70px;" class="btn btn-default btn-lg" onclick="handleButtonClick('angry')">😠</button>
+      <button style="width: 70px;" class="btn btn-default btn-lg" onclick="handleButtonClick('surprise')">😮</button>
+      <button style="width: 70px;" class="btn btn-default btn-lg" onclick="handleButtonClick('neutral')">😐</button>
+    </div>
+  </div>
+  <p>
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/grupal">Atrás</a>
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/">Menú</a>
+  </p>
+  <script>
+    function handleButtonClick(action) {
+    const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+    fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+        .then(response => response.json())
+        .then(data => {
+            console.log("Acción realizada: ", data.action);
+        })
+        .catch(error => console.error('Error:', error));
+    }
+  </script>
+  </body>
+</html>

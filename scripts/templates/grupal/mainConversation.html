@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+  </head>
+  <body>
+  <h1>Conversación:</h1>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>PREGUNTAS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('howRU')">¿Cómo estás?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('mom')">¿Cómo se llama tu mamá?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('dad')">¿Cómo se llama tu papá?</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name_castor1')">¿Cúal es mi nombre?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('color')">¿Cúal es tu color favorito?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('animalFav')">¿Cúal es tu animal favorito?</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cancionFav')">¿Cúal es tu cancion favorita?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('edad')">¿Cúantos años tienes?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name_castor3')">¿Como te llamas?</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('liketoplay')">¿Te gusta jugar?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('fav_meal')">¿Cúal  es tu comida favorita?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cookies')">¿Te gustan las galletas?</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cookiesFav')">¿Cúal es tu galleta favorita?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cookiesFavCASTOR')">¿Has probado las Oreo?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('likeit')">¿Te gusta?</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('dotoday')">¿Que has hecho hoy?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name_castor4')">¿Recuerdas mi nombre?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('breakfast')">¿Que desayunaste?</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('who')">¿Con quien viniste hoy?</button>       
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cumple')">¿Cuando cumples anios?</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('te_espero_jueves')">¡Te espero el jueves!</button>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>RESPUESTAS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name_castor2')">Mi nombre es CASTOR</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('age')">Yo tengo 10 anios</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('imGood')">Yo estoy muy bien</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Metoo')">Yo también</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Likewise')">El mío también</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Likewise2')">La mía también</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('lo_tendre_en_cuenta')">Lo tendre en cuenta</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Hearthat')">Me alegra escuchar eso</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('ColorGreen')">Mi color favorito es el verde</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('MianimalFav')">Mi animal favorito es el perro</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('DogSound')">El perro hace...</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('MigalletaFav')">Mi galleta favorita es la oreo</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Cookiesgift')">Te traje unas galletas</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('deli')">Delicioso</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('deli2')">Son deliciosas</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('pawsong')">Tengo la cancion de paw patrol</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('sonicsong')">Tengo la cancion de sonic</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('aloneplay')">Yo he estado solo</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Favthings')">Me gusta jugar contigo</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('si')">Si</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('no')">No</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('no_se')">No se</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('thanks')">Gracias</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('yourwelcome')">De nada</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('ilove')">Te quiero</button>
+    </div>
+  </div>
+    <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES OBJETIVO CONSEGUIDO</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj1')">¡Muy Bien!</button>   <!-- Good Job -->
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj3')">¡Que Bien!</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj7')">¡Excelente!</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj10')">Eso no se hace</button>
+      <p></p>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj11')">No hagas eso</button>
+      <button style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj12')">Tu puedes</button>
+    </div>
+  </div>
+    <p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/grupal">Atrás</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/">Menú</a>
+    </p>
+    <script>
+    function handleButtonClick(action) {
+    const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+    fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+        .then(response => response.json())
+        .then(data => {
+            console.log("Acción realizada: ", data.action);
+        })
+        .catch(error => console.error('Error:', error));
+    }
+  </script>
+
+  </body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+</head>
+<body>
+  <h1>Alimentos</h1>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>NOMBRES</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Cedrick')">Cedrick</a>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Santy')">Santy  </a>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Emily')">Emily  </a>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Leon_n')">León   </a>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Matheo')">Matheo </a>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Dylan')">Dylan  </a>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>OBJETOS</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('berenjena')">Berenjena</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('papa')">Papa</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('lechuga')">Lechuga</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('brocoli')">Brócoli</a></li>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('choclo')">Choclo</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('ajo')">Ajo</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('huevos')">Huevos</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('pepino')">Pepino</a></li>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('zanahoria')">Zanahoria</a></li>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>VAMOS A JUGAR CON...</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conberenjena')">Berenjena</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conpapa')">Papa</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conlechuga')">Lechuga</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conbrocoli')">Brócoli</a></li>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conchoclo')">Choclo</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conajo')">Ajo</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conhuevos')">Huevos</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conpepino')">Pepino</a></li>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('jugar_conzanahoria')">Zanahoria</a></li>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>BUSCA</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_berenjena')">Berenjena</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_papa')">Papa</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_lechuga')">Lechuga</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_brocoli')">Brócoli</a></li>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_choclo')">Choclo</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_ajo')">Ajo</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_huevos')">Huevos</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_pepino')">Pepino</a></li>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('busca_zanahoria')">Zanahoria</a></li>
+        </div>
+    </div>
+    <div class="panel panel-primary">
+        <div class="panel-heading"><h3 style="text-align: center;"><strong>ENCUENTRA</strong></h3></div>
+        <div class="panel-body" style="text-align: center;">
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_berenjena')">Berenjena</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_papa')">Papa</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_lechuga')">Lechuga</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_brocoli')">Brócoli</a></li>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_choclo')">Choclo</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_ajo')">Ajo</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_huevos')">Huevos</a></li>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_pepino')">Pepino</a></li>
+            <p></p>
+            <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('encuentra_zanahoria')">Zanahoria</a></li>
+        </div>
+    </div>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/individual">Menú</a>
+</body>
+<script>
+  function handleButtonClick(action) {
+  const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+  fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+      .then(response => response.json())
+      .then(data => {
+          console.log("Acción realizada: ", data.action);
+      })
+      .catch(error => console.error('Error:', error));
+  }
+</script>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+  </head>
+  <body>
+  <h1>Atención Focalizada</h1>
+    <div style="text-align: center;">
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('explain')">Explicar Actividad: Busca el Objeto</a>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('explain2')">Explicar Actividad: Muestrame el Objeto</a>
+    <p></p>
+       <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('songBattle')">En la batalla ... 🎵</a>
+       <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('traer')">Traelo</a>
+       <p></p>
+       <div class="btn-group">
+        <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Nombre
+          <span class="caret"></span></button>
+          <ul class="dropdown-menu">
+            <li><a style="font-size: large;" onclick="handleButtonClick(name1)">Jose Emilio</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick(name2)">Belen</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick(name3)">Italo</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick(name4)">Tahiel</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick(name5)">Yamir</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick(name6)">Enzo</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick(name7)">Rafael</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick(name8)">Antonella</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick(name9)">Mateo</a></li>
+          </ul>
+      </div>
+    </div>
+  <p></p>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>OBJETOS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cow')" href="/L1/FA/cow">Vaca 🐄</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('horse')" href="/L1/FA/horse">Caballo 🐎</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('table')" href="/L1/FA/table">Mesa</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('chair')" href="/L1/FA/chair">Silla 🪑</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/plane">Avión ✈️</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/helicopter">Helicoptero 🚁</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/car">Auto 🚗</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/ball">Pelota 🔴</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/apple">Manzana 🍎</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sombrero">Gorro 🎩</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/banana">Platano 🍌</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/pera">Pera 🍐</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/frutilla">Frutilla 🍓</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/limon">Limon 🍋</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/naranja">Naranja 🍊</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/zanahoria">Zanahoria 🥕</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/perro">Perro 🐶</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/conejo">Conejo 🐰</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/mono">Mono 🐒</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/tigre">Tigre 🐯</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/jirafa">Jirafa 🦒</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/leon">Leon 🦁</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/canguro">Canguro 🦘</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/gato">Gato 😺</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/oso">Oso 🐻</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/vaso">Vaso</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/cepillo">Cepillo</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/cepillo_dientes">Cepillo de Dientes</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/plato">Plato</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/tenedor">Tenedor</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/cuchara">Cuchara</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/basura">Basura</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/underwear">Calzoncillos</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/shirt">Camisa 👔</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/scrap">Correa</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/socks">Medias 🧦</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/pants">Pantalon 👖</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/toiletpaper">Confort 🧻</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sack">Saco 🧥</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/camisa">Camisa 👔</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/ojos">Ojos 👀</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/zapatos">Zapatos 👞</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/botones">Botones 🔴</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>MUESTRAME</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_vaca">Vaca 🐄</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_caballo">Caballo 🐎</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_chancho">Chancho</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_oveja">Oveja</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_pollito">Pollito</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_leon">Leon 🦁</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_mono">Mono 🐒</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_elefante">Elefante</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_serpiente">Serpiente</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_sapo">Sapo</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_cabeza_nino">Cabeza - Niño</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_brazos_nino">Brazos - Niño</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_piernas_nino">Piernas - Niño</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_manos_nino">Manos - Niño</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_pies_nino">Pies - Niño</a>
+      <a style="width: 185px;" class="btn btn-default btn-lg" href="/L1/FA/show_ojos_carapapa">Ojos - Cara de Papa</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/L1/FA/show_nariz_carapapa">Nariz - Cara de Papa</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/L1/FA/show_boca_carapapa">Boca - Cara de Papa</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" href="/L1/FA/show_orejas_carapapa">Orejas - Cara de Papa</a>
+      <p></p>
+      <a style="width: 210px;" class="btn btn-default btn-lg" href="/L1/FA/show_manos_carapapa">Manos - Cara de Papa</a>
+      <a style="width: 150px;" class="btn btn-default btn-lg" href="/L1/FA/show_ojos_nino">Ojos - Niño</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_boca_nino">Boca - Niño</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_nariz_nino">Nariz - Niño</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_orejas_nino">Orejas - Niño</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_cejas_nino">Cejas - Niño</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_cepillo_dientes">Cepillo de Dientes</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_ducha">Ducha</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_secador_pelo">Secador de Pelo</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_lavamanos">Lavamanos</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_toalla">Toalla</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_taza_bano">Taza de Baño</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_refrigerador">Refrigerador</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_olla">Olla</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_cuchara">Cuchara</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_vaso">Vaso</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_cuchillo">Cuchillo</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_amarillo">Amarillo</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_azul">Azul</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_rojo">Rojo</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_negro">Negro</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_blanco">Blanco</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_verde">Verde</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_morado">Morado</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_naranja">Naranjo</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_cafe">Cafe</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_rosado">Rosado</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/where_auto">Auto</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/where_moto">Moto</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/where_tren">Tren</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/where_bicicleta">Bicicleta</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/where_ambulancia">Ambulancia</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/where_helicoptero">Helicoptero</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/where_avion">Avion</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/where_parapente">Parapente</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/where_globo">Globo</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_mama">Mama</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_papa">Papa</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_abuela">Abuela</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_abuelo">Abuelo</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_nino">Nino</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/show_nina">Nina</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/which_huevito_triste">Huevito Triste</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/which_huevito_feliz">Huevito Feliz</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/which_huevito_enojado">Huevito Enojado</a>
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/L1/FA/which_huevito_preocupado">Huevito Preocupado</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>SONIDOS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_vaca_af">Vaca</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_caballo_af">Caballo 🐎</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_chancho_af">Chancho</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_oveja_af">Oveja</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_pollito_af">Pollito</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_leon_af">Leon 🦁</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_mono_af">Mono 🐒</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_elefante_af">Elefante</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_serpiente_af">Serpiente</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_sapo_af">Sapo</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_cepillo_dientes">Cepillo de Dientes</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_ducha">Ducha</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_secador_pelo">Secador de Pelo</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_jabon_manos">Lavamanos</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_taza_bano">Taza de Baño</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_refrigerador">Refrigerador</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_estufa">Olla</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_cuchara">Cuchara</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_vaso">Vaso</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_cuchillo">Cuchillo</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_auto">Auto</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_moto">Moto</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_tren">Tren</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_bicicleta">Bicicleta</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_ambulancia">Ambulancia</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_helicoptero">Helicoptero</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/sonido_avion">Avion</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES OBJETIVO CONSEGUIDO</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/gj1">¡Muy Bien!</a>   <!-- Good Job -->
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/gj2">¡Te Felicito!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/gj3">¡Que Bien!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/gj4">¡Lo Lograste!</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/gj5">¡Lo Hiciste Bien!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/gj6">¡Felicitaciones!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/gj7">¡Excelente!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/gj8">¡Sigamos jugando!</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES PARA INCENTIVAR</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/nt1">Intenta Otra Vez</a> <!-- Nice Try -->
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/nt2">Estuvo Cerca</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/nt3">Casi lo Logras</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/nt5">¡Asi es!</a>
+      <p></p>
+      <a style="width: 150px;" class="btn btn-default btn-lg" href="/L1/FA/nt7">¡No te escucho!</a>
+      <a style="width: 250px;" class="btn btn-default btn-lg" href="/L1/FA/nt8">¡Puedes hablar mas fuerte!</a>
+      <a style="width: 150px;" class="btn btn-default btn-lg" href="/L1/FA/nt9">¡Con gusto!</a>
+      <a style="width: 150px;" class="btn btn-default btn-lg" href="/L1/FA/nt10">¡Sientate!</a>
+      <p></p>
+      <a style="width: 160px;" class="btn btn-default btn-lg" href="/L1/FA/nt11">¡Ven!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/nt12">¡Ponme atencion!</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/me_duele">Me duele</a>
+      <a style="width: 190px;" class="btn btn-default btn-lg" href="/L1/FA/no_pegar">No me pegues duele</a>
+      <p></p>
+      <a style="width: 190px;" class="btn btn-default btn-lg" href="/L1/FA/lastimar">Me estas lastimando</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/t1">Todo esta bien</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/t2">No pasa nada</a>
+      <a style="width: 160px;" class="btn btn-default btn-lg" href="/L1/FA/t3">No</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/t4">Mirame</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/t5">No grites</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/t6">No llores</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/t7">Si</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/t8">Gracias</a>
+      <a style="width: 220px;" class="btn btn-default btn-lg" href="/L1/FA/t9">Me alegra escuchar eso</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" href="/L1/FA/t10">Se dice por favor</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>EMOCIONES</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 70px;" class="btn btn-default btn-lg" href="/L1/FA/happy">🙂</a>
+      <a style="width: 70px;" class="btn btn-default btn-lg" href="/L1/FA/sad">🙁</a>
+      <a style="width: 70px;" class="btn btn-default btn-lg" href="/L1/FA/angry">😠</a>
+      <a style="width: 70px;" class="btn btn-default btn-lg" href="/L1/FA/surprise">😮</a>
+      <a style="width: 70px;" class="btn btn-default btn-lg" href="/L1/FA/neutral">😐</a>
+    </div>
+  </div>
+  <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>OTROS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/L1/FA/lookAtMe">Mírame 👀</a>
+    </div>
+  </div>
+  <p>
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/L1">Atrás</a>
+      <a style="width: 200px;" class="btn btn-default btn-lg" href="/">Menú</a>
+  </p>
+  <script>
+    function handleButtonClick(action) {
+    const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+    fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+        .then(response => response.json())
+        .then(data => {
+            console.log("Acción realizada: ", data.action);
+        })
+        .catch(error => console.error('Error:', error));
+    }
+  </script>
+  </body>
+</html>

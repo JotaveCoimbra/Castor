@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="..\..\static\bootstrap.min.css">
+  <script src="..\..\static\jquery.min.js"></script>
+  <script src="..\..\static\bootstrap.min.js"></script>
+  <style>
+    body
+    {
+      width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 0 20px 20px 20px;
+      border: 3px solid black;
+      font-family: "Gill Sans Extrabold", Helvetica, sans-serif;
+    }
+
+    h1
+    {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    p
+    {
+      text-align: center;
+    }
+
+
+    .button
+    {
+      background:transparent;
+      border: 1px solid transparent;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px;
+      padding: 5px 15px;
+      text-align: center;
+      text-decoration: none;
+      display:inline-block;
+      outline:none;
+      position:relative;
+      top:0;
+      text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);
+      -webkit-transition: all 0.2s ease-in-out 0s;
+      -moz-transition: all 0.2s ease-in-out 0s;
+      -ms-transition: all 0.2s ease-in-out 0s;
+      transition: all 0.2s ease-in-out 0s;
+    }
+
+    .grey
+    {
+      background:#4c4c4c;
+      color:#fff;
+      box-shadow: 0 2px 0 #333333;
+    }
+
+    .grey:hover
+    {
+      background:#747373;
+    }
+
+    .grey:active, .grey:focus
+    {
+      background:#444444;
+    }
+  </style>
+</head>
+<body>
+<h1>CASTOR Robot 🤖</h1>
+<div class="panel panel-primary">
+  <div class="panel-heading"><h3 style="text-align: center;"><strong>SALUDOS</strong></h3></div>
+  <div class="panel-body" style="text-align: center;">
+    <div class="btn-group">
+      <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Hola
+        <span class="caret"></span></button>
+        <ul class="dropdown-menu">
+          <li><a style="font-size: large;" onclick="handleButtonClick('hola_cedrick')">Cedrick</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('hola_santy')">Santy</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('hola_emily')">Emily</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('hola_leon')">León</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('hola_matheo')">Matheo</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('hola_dylan')">Dylan</a></li>
+        </ul>
+    </div>
+    <div class="btn-group">
+      <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Chao
+        <span class="caret"></span></button>
+        <ul class="dropdown-menu">
+          <li><a style="font-size: large;" onclick="handleButtonClick('chao_cedrick')">Cedrick</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('chao_santy')">Santy</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('chao_emily')">Emily</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('chao_leon')">León</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('chao_matheo')">Matheo</a></li>
+          <li><a style="font-size: large;" onclick="handleButtonClick('chao_dylan')">Dylan</a></li>
+        </ul>
+    </div>
+  </div>
+</div>
+<h2 style="text-align: center;">CONVERSACION</h2>
+<div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>PREGUNTAS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('howRU')">¿Cómo estás?</a>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('mom')"  >¿Cómo se llama tu mamá?</a>
+      <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('dad')"  >¿Cómo se llama tu papá?</a>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('como_mellamo')">¿Cúal es mi nombre?</a>
+      <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('color')">¿Cúal es tu color favorito?</a>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('animalFav')" >¿Cúal es tu animal favorito?</a>
+      <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cancionFav')">¿Cúal es tu cancion favorita?</a>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('edad')">¿Cúantos años tienes?</a>
+      <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('como_te_llamas')">¿Como te llamas?</a>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('liketoplay')">¿Te gusta jugar?</a>
+      <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('fav_meal')">¿Cúal  es tu comida favorita?</a>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cookies')">¿Te gustan las galletas?</a>
+      <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cookiesFav')">¿Cúal es tu galleta favorita?</a>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cookiesFavCASTOR')">¿Has probado las Oreo?</a>
+      <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('likeit')">¿Te gusta?</a></li>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('dotoday')">¿Que has hecho hoy?</a>
+      <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('recuerdas_nombre')">¿Recuerdas mi nombre?</a>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('breakfast')">¿Que desayunaste?</a>
+      <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('who')">¿Con quien viniste hoy?</a>        
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('cumple')">¿Cuando cumples anios?</a>
+	    <p></p>
+      <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('te_espero_jueves')">¡Te espero el jueves!</a>
+    </div>
+</div>
+<div class="panel panel-primary">
+  <div class="panel-heading"><h3 style="text-align: center;"><strong>RESPUESTAS</strong></h3></div>
+  <div class="panel-body" style="text-align: center;">
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('name2')">Mi nombre es CASTOR</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('age')">Yo tengo 10 anios</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('imGood')">Yo estoy muy bien</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Metoo')">Yo también</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Likewise')">El mío también</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Likewise2')">La mía también</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('lo_tendre_en_cuenta')">Lo tendre en cuenta</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Hearthat')">Me alegra escuchar eso</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('ColorGreen')">Mi color favorito es el verde</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('MianimalFav')">Mi animal favorito es el perro</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('DogSound')">El perro hace...</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('MigalletaFav')">Mi galleta favorita es la oreo</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Cookiesgift')">Te traje unas galletas</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('dulce')">Te traje un dulce</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('deli')">Delicioso</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('deli2')">Son deliciosas</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('pawsong')">Tengo la cancion de paw patrol</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('sonicsong')">Tengo la cancion de sonic</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('aloneplay')">Yo he estado solo</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Favthings')">Me gusta jugar contigo</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('si')">Si</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('no')">No</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('nose')">No se</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('thanks')">Gracias</a></li>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('yourwelcome')">De nada</a></li>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('ilove')">Te quiero</a></li>
+    </ul>
+  </div>
+</div>
+<div class="panel panel-primary">
+  <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES ENTREVISTA</strong></h3></div>
+  <div class="panel-body" style="text-align: center;">
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('entrev_saludo')">Saludo</a>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('entrev_pais')">Pais de Origen</a>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('entrev_universidad')">Universidad de Origen</a>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('entrev_funcion')">Funcion</a>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('entrev_trabajo')">Trabajo Actual</a>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('entrev_despedida')">Despedida</a>
+    <p></p>
+    <a style="width: 350px;" class="btn btn-default btn-lg" onclick="handleButtonClick('entrev_saludoEspecial')">Saludo Especial Escuela</a>
+  </div>
+</div>
+<div class="panel panel-primary">
+  <div class="panel-heading"><h3 style="text-align: center;"><strong>FRASES OBJETIVO CONSEGUIDO</strong></h3></div>
+  <div class="panel-body" style="text-align: center;">
+    <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj1')" >¡Muy Bien!</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj3')" >¡Que Bien!</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj7')" >¡Excelente!</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj10')">Eso no se hace</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj11')">No hagas eso</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('gj12')">Tu puedes</a>
+  </div>
+</div>
+<div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>BATALLA DEL CALENTAMIENTO</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('songBattle')">En la batalla ... 🎵</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('explain_indicaciones_sargento')">Explicacion</a>
+      <p></p>
+      <a style="width: 61px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('indication3')"  >Salta</a>
+      <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication16')" >Has cara de felicidad 😁</a>
+      <a style="width: 185px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication12')" >Toca mis botones 🧥</a>
+      <a style="width: 244px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication38')" >Busca legos de color rosado</a>
+      <p></p>
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication10')">Aplaude 2 👏</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication43')">Busca un elefante</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication13')">Agachate 👇</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication19')">Toca tu boca 👄</a>
+      <p></p>
+      <a style="width: 140px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication41')" >Busca un auto</a>
+      <a style="width: 180px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication5')"  >Toca mis pies 👉🦶</a>
+      <a style="width: 200px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication17')" >Has cara de miedo 😨</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication11')" >Da una vuelta 🤸</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication25')" >Levanta mano derecha 🤚</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication34')" >Busca legos de color rojo</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication2')"  >Dame la mano 🤝</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication14')" >Has cara de asombro 😱</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication30')" >Toca mi pie D 🦶</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication42')" >Busca un caballo</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication4')"  >Toca mi cabeza 👉🤖</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication45')" >Busca 2 objetos redondos</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication15')" >Has cara de enojo 😡</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication20')" >Toca tus codos 💪</a>
+      <a style="width: 240px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication35')" >Busca legos de color verde</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication51')" >Da 2 vueltas 🤸</a>
+      <p></p>
+      <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication52')">Salta en un pie</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication28')">Toca nariz derecha 👃</a>
+      <a style="width: 255px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication36')">Busca legos de color amarillo</a>
+      <p></p>
+      <a style="width: 170px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication53')">Saca la lengua</a>
+      <a style="width: 280px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication54')">Di tu nombre con lengua afuera</a>
+      <a style="width: 250px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication46')">Toca un objeto rectangular</a>
+      <p></p>
+      <a style="width: 250px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication37')">Busca legos de color blanco</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication47')">Trae dos objetos color rojo</a>
+      <a style="width: 200px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication31')">Toca mi pie I 🦶</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication44')">Busca 3 lapices</a>
+      <a style="width: 235px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication26')">Levanta mano izquierda 🤚</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication29')">Toca nariz izquierda 👃</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication48')">Corre hasta la puerta</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication21')">Toca tu cola</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication15')">Has cara de enojo 😡</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication8')" >Trae la vaca 🙏🐄</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication13')">Agachate 👇</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication49')">Aplaude 5 👏</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication40')" >Busca el Gato con Botas</a>
+      <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication23')" >Toca tus pies 🦶</a>
+      <a style="width: 245px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication50')" >Choca los cinco con Priscilla</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication6')" >Trae el carro 🙏🚗</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication7')" >Trae la oveja 🙏🐑</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication24')">Objeto derecha avion</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication27')"  >Objeto derecha manzana</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication33')"  >Objeto izquierda vaca</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication14a')" >Decir choca los 5</a>
+      <p></p>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication9')"   >Choca los 5 🖐</a>
+      <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('indication13a')" >Bajar brazo</a>
+      </div>
+    </div>
+</div>
+<div class="panel panel-primary">
+  <div class="panel-heading"><h3 style="text-align: center;"><strong>CANCIONES NIVEL 2</strong></h3></div>
+  <div class="panel-body" style="text-align: center;">
+    <a style="width: 310px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round1')">Cabeza, Hombros, Rodillas y Pies</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round2')">Partes del Cuerpo</a>
+    <a style="width: 225px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round3')">Si Estas Feliz Y Lo Sabes</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round4')">Chuchuwa</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round5')">Brinca y para</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round6')">Baile Animales</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round7')">Mueve el Cuerpo</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round8')">Baile del Gorila</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round9')">Soy una Taza</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round10')">Josefina la Gallina</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round11')">Saco la Manita</a>
+    <p></p>
+    <a style="width: 220px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round12')">El Osito esta Enojado</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round13')">El Baile del Sapito</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('round14')">Congelados</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('vocales')">Ronda de las Vocales</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('los_colores')">Los Colores Voy a Decir</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('medios_transporte')">Los Medios de Transporte</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('un_elefante')">Un Elefante</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('a_mi_burro')" >Mi Burro</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('la_vaca_lola')" >La Vaca Lola</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('dias_semana')" >Dias de la Semana</a>
+    <p></p>
+    <a style="width: 160px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('colores_2')">Colores</a>
+    <a style="width: 170px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('numeros')">Numeros</a>
+    <a style="width: 178px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('sammy_hel')">Sammy el Heladero</a>
+    <a style="width: 190px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('figuras_geo')">Figuras Geometricas</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('hipopotamo')">Mi Hipopotamo</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('pin_pon')" >Pin Pon</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('el_auto_papa')" >El Auto de Papa</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('colores')" >Colores</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('sentimientos')">Sentimientos</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song1')">Pista Pop 🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song2')">Pista Electrónica 🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song3')">Pista Mapalé 🎵</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song4')">Pista Salsa ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song5')">Pista Merengue 🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song6')">Pista Reggaeton ‍🎵</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song7')">Pista llanera ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song8')">Pista aerobicos ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song9')">Pista Paw patrol ‍🎵</a>
+    <p></p>
+    <a style="width: 200px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song10')">Pista Sonic ‍🎵</a>
+    <a style="width: 234px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song11')">Pista Cumbia Monstruo ‍🎵</a>
+    <a style="width: 265px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song12')">Pista Bate con la Cucharita ‍🎵</a>
+    <p></p>
+    <a style="width: 200px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song13')">Pista Cumbia ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song14')">Pista Baile Chocolo ‍🎵</a>
+    <a style="width: 260px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song15')">Los Medios de Transporte ‍🎵</a>
+    <p></p>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song16')">Pista Reggaeton 2 ‍🎵</a>
+    <a style="width: 233px;" class="btn btn-default btn-lg" onclick="handleButtonClick('song17')">Soy una Taza ‍🎵</a>     
+    <p></p>
+    <a style="width: 280px;" class="btn btn-default btn-lg" onclick="handleButtonClick('marcha_clementina')">La Marcha de mi Tía Clementina</a>
+    <a style="width: 230px;" class="btn btn-default btn-lg" onclick="handleButtonClick('el_sonido_de_los_animales')">El Sonido de los Animales</a>
+    <a style="width: 200px;" class="btn btn-default btn-lg" onclick="handleButtonClick('los_pollitos')">Los Pollitos Dicen</a>
+    <p></p>  
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Pollito_pio')">Pollito pio</a>  
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Las_ruedas_del_autobus')">Las Ruedas del Autobus</a>
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('La_risa_de_las_vocales')">La Risa de las Vocales</a>
+    <p></p>
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Mi_cuerpo_hace_musica')">Mi cuerpo hace musica</a>
+    <a style="width: 220px;" class="btn btn-default btn-lg" onclick="handleButtonClick('Viaja_por_el_mundo')">Viaja por el Mundo</a>       
+  </div>
+</div>
+    <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>ACCIONES</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('stop')">Parar ⏹️</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('pause')">Pausar ⏸️</a>
+      <a style="width: 175px;" class="btn btn-default btn-lg"  onclick="handleButtonClick('play')">Seguir ▶️</a>
+    </div>
+    </div>
+
+
+<div class="panel panel-primary">
+  <div class="panel-heading"><h3 style="text-align: center;"><strong>SESIONES</strong></h3></div>
+  <div class="panel-body" style="text-align: center;">
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/prendas_vestir">Prendas de Vestir</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/tunel_autos">Tunel de autos</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/comida_basura">Comida Basura</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/torre_argollas">Torre de argollas</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/banera">Bañera</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/animales_granja">Animales de la granja</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/animales_selva">Animales de la selva</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/animales_mar">Animales del mar</a>
+    <p></p>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/dinosaurios">Dinosaurios</a>
+    <a style="width: 175px;" class="btn btn-default btn-lg" href="/alimentos">Animales del mar</a>
+  </div>
+</div>
+<!-- <div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>JUEGOS</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <div class="btn-group">
+        <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Vamos a jugar con
+          <span class="caret"></span></button>
+          <ul class="dropdown-menu">
+            <li><a style="font-size: large;" onclick="handleButtonClick('prendas_vestir')">Prendas de vestir</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('tunel_autos')">Tunel de autos</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('comida_basura')">Comida Basura</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('torre_argollas')">Torre de argollas</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('banera')">Bañera</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('animales_granja')">Animales de Granja</a></li>
+          </ul>
+      </div>  
+      <div class="btn-group">
+            <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Prendas de vestir
+              <span class="caret"></span></button>
+              <ul class="dropdown-menu">
+                <li><a style="font-size: large;" onclick="handleButtonClick('pantalon')">Pantalón</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('calzon')">Calzón</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('calcetines')">Calcetines</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('polera')">Polera</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('poleron')">Polerón</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('vestido')">Vestido</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('falda')">Falda</a></li>
+              </ul>
+        </div>
+        <p></p>
+        <div class="btn-group">
+            <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Tunel de autos
+              <span class="caret"></span></button>
+              <ul class="dropdown-menu">
+                <li><a style="font-size: large;" onclick="handleButtonClick('a_azul')">Auto azul</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('a_rojo')">Auto rojo</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('a_amarillo')">Auto amarillo</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('a_verde')">Auto Verde</a></li>
+              </ul>
+        </div>
+        <div class="btn-group">
+            <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Comida Basura
+              <span class="caret"></span></button>
+              <ul class="dropdown-menu">
+                <li><a style="font-size: large;" onclick="handleButtonClick('helado')">Helado</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('donas')">Donas</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('paletas')">Paletas</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('dulces')">Dulces</a></li>
+              </ul>
+        </div>
+        <p></p>
+        <div class="btn-group">
+          <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Torre de argollas
+            <span class="caret"></span></button>
+            <ul class="dropdown-menu">
+              <li><a style="font-size: large;" onclick="handleButtonClick('argolla_verde')">Argolla verde</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('argolla_amarillo')">Argolla amarilla</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('argolla_rosada')">Argolla rosada</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('argolla_azul')">Argolla azul</a></li>
+            </ul>
+        </div>
+        <div class="btn-group">
+          <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Bañera
+            <span class="caret"></span></button>
+            <ul class="dropdown-menu">
+              <li><a style="font-size: large;" onclick="handleButtonClick('pato_amarillo')">Patito Amarillo</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('pato_rosado')">Patito Rosado</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('pato_verde')">Patito Verde</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('pato_naranja')">Patito Naranja</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('pato_morado')">Patito Morado</a></li>
+            </ul>
+        </div>
+        <p></p>
+        <div class="btn-group">
+          <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Animales de la granja
+            <span class="caret"></span></button>
+            <ul class="dropdown-menu">
+              <li><a style="font-size: large;" onclick="handleButtonClick('gallo')">Gallo</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('vaca')">Vaca</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('pato')">Pato</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('cabra')">Cabra</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('toro')">Toro</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('burro')">Burro</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('gato')">Gato</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('ternero')">Ternero</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('oveja')">Oveja</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('perro')">Perro</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('caballo')">Caballo</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('conejo')">Conejo</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('pollo')">Pollito</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('chancho')">Chancho</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<div class="panel panel-primary">
+    <div class="panel-heading"><h3 style="text-align: center;"><strong>INDICACIONES</strong></h3></div>
+    <div class="panel-body" style="text-align: center;">
+      <div class="btn-group">
+        <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Busca
+          <span class="caret"></span></button>
+          <ul class="dropdown-menu">
+            <li><a style="font-size: large;" onclick="handleButtonClick('animales_selva')">Animales de la selva</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('animales_mar')">Animales del mar</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('alimentos')">Alimentos</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('dinosaurios')">Dinosaurios</a></li>
+          </ul>
+      </div>  
+      <div class="btn-group">
+        <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Encuentra
+          <span class="caret"></span></button>
+          <ul class="dropdown-menu">
+            <li><a style="font-size: large;" onclick="handleButtonClick('e_animales_selva')">Animales de la selva</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('e_animales_mar')">Animales del mar</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('e_alimentos')">Alimentos</a></li>
+            <li><a style="font-size: large;" onclick="handleButtonClick('e_dinosaurios')">Dinosaurios</a></li>
+          </ul>
+      </div>
+      <p></p>
+        <div class="btn-group">
+            <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Animales de la selva
+              <span class="caret"></span></button>
+              <ul class="dropdown-menu">
+                <li><a style="font-size: large;" onclick="handleButtonClick('leopardo')">Leopardo</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('canguro')">Canguro</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('elefante')">Elefante</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('jirafa')">Jirafa</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('oso_polar')">Oso Polar</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('tigre')">Tigre</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('leon')">Leon</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('rinoceronte')">Rinoceronte</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('camello')">Camello</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('alce')">Alce</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('ciervo')">Ciervo</a></li>
+              </ul>
+        </div>
+        <div class="btn-group">
+            <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Animales del mar
+              <span class="caret"></span></button>
+              <ul class="dropdown-menu">
+                <li><a style="font-size: large;" onclick="handleButtonClick('delfin')">Delfin               </a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('foca')">Foca                   </a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('lobo_marino')">Lobo Marino     </a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('ballena')">Ballena             </a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('tiburon')">Tiburon             </a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('pez_espada')">Pez Espada       </a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('estrella_mar')">Estrella de Mar</a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('langosta')">Langosta           </a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('cangrejo')">Cangrejo           </a></li>
+                <li><a style="font-size: large;" onclick="handleButtonClick('pulpo')">Pulpo                 </a></li>
+              </ul>
+        </div>
+        <p></p>
+        <div class="btn-group">
+          <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Alimentos
+            <span class="caret"></span></button>
+            <ul class="dropdown-menu">
+              <li><a style="font-size: large;" onclick="handleButtonClick('berenjena')">Berenjena</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('papa')">Papa</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('lechuga')">Lechuga</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('brocoli')">Brócoli</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('choclo')">Choclo</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('ajo')">Ajo</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('huevos')">Huevos</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('pepino')">Pepino</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('zanahoria')">Zanahoria</a></li>
+            </ul>
+        </div>
+        <div class="btn-group">
+          <button style="width: 350px;" class="btn btn-default btn-lg dropdown-toggle" type="button" data-toggle="dropdown">Dinosaurios
+            <span class="caret"></span></button>
+            <ul class="dropdown-menu">
+              <li><a style="font-size: large;" onclick="handleButtonClick('tiranosaurio')">Tiranosaurio Rex</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('velociraptor')">Velociraptor</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('ankylosaurios')">Ankylosaurios</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('triceratops')">Triceratops</a></li>
+              <li><a style="font-size: large;" onclick="handleButtonClick('pterosaurios')">Pterosaurios</a></li>
+            </ul>
+        </div>
+    </div>
+</div> -->
+<a style="width: 175px;" class="btn btn-default btn-lg" href="/">Menú</a>
+<script>
+  function handleButtonClick(action) {
+  const baseURL = window.location.origin;  // Obtiene la URL base (http://127.0.0.1:5000)
+  fetch(`${baseURL}/${action}`) // Concatena la base con la acción
+      .then(response => response.json())
+      .then(data => {
+          console.log("Acción realizada: ", data.action);
+      })
+      .catch(error => console.error('Error:', error));
+  }
+</script>
+</body>
+</html>
