@@ -442,9 +442,13 @@ def actionMainMenu(action):
 	elif action == "Fono2":
 		print(action)
 		template = "Fono2/Fono2_Menu.html"
+
+#### Experiencia
+	elif action == "EX":
+		print(action)
+		template = "experiencia.html"
         
-    #Ingreso
-    
+#Ingreso
 	elif action == "hola_dylan":
 		print(action)
 		#pubSpeaker.publish("sounds_TO1/hola_dylan")
