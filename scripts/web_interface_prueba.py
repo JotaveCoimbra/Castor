@@ -5499,7 +5499,7 @@ def Body(action):
 
 
 ######################################
-############### LVL 1 ################
+############### Atención Menu ################
 ######################################
 
 @app.route("/L1")
@@ -5507,7 +5507,7 @@ def L1():
 	templateData = {
 		'title' : 'Nivel 1',
 	}
-	return render_template('largo_plazo/level1.html', **templateData)
+	return render_template('largo_plazo/AttentionMenu.html', **templateData)
 
 ######################################
 ############### Imitación Física ################
@@ -8787,7 +8787,7 @@ def actionL1_VI(action):
 	return render_template(template, **templateData)
 
 ######################################
-############### LVL 2 ################
+############### Imitación Verbal Menu ################
 ######################################
 
 @app.route("/L2")
@@ -8795,7 +8795,7 @@ def L2():
 	templateData = {
 		'title' : 'Nivel 2',
 	}
-	return render_template('largo_plazo/level2.html', **templateData)
+	return render_template('largo_plazo/VerbalMenu.html', **templateData)
 
 ##############################################
 ################ LVL 2 Actions ###############
@@ -15434,7 +15434,7 @@ def actionL2_VI8(action):
 	return render_template(template, **templateData)
 
 ######################################
-############### LVL 3 ################
+############### Memory Menu ################
 ######################################
 
 @app.route("/L3")
@@ -15442,7 +15442,7 @@ def L3():
 	templateData = {
 		'title' : 'Nivel 3',
 	}
-	return render_template('largo_plazo/level3.html', **templateData)
+	return render_template('largo_plazo/MemoryMenu.html', **templateData)
 
 ##############################################
 ################ LVL 3 Actions ###############
@@ -19317,7 +19317,7 @@ def actionL3_VI(action):
 	return render_template(template, **templateData)
 
 ######################################
-############### LVL 4 ################
+###############  instrucciones Menu ################
 ######################################
 
 @app.route("/L4")
@@ -19325,7 +19325,7 @@ def L4():
 	templateData = {
 		'title' : 'Nivel 4',
 	}
-	return render_template('largo_plazo/level4.html', **templateData)
+	return render_template('largo_plazo/InstructionsMenu.html', **templateData)
 
 ##############################################
 ################ LVL 4 Actions ###############
