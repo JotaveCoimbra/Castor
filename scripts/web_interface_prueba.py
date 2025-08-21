@@ -5509,6 +5509,19 @@ def L1():
 	}
 	return render_template('largo_plazo/level1.html', **templateData)
 
+######################################
+############### Imitación Física ################
+######################################
+@app.route("/ImitacionFisica")
+def L5():
+	templateData = {
+		'title' : 'Nivel 1',
+	}
+	return render_template('largo_plazo/ImitacionFisica.html', **templateData)
+
+
+	
+
 ##############################################
 ################ LVL 1 Actions ###############
 ##############################################
